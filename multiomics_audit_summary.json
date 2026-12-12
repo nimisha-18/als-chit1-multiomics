@@ -1,0 +1,448 @@
+{
+  "GSE153960_SpinalCord": {
+    "n_als": 338,
+    "n_ctrl": 94,
+    "n_total": 432,
+    "n_genes_tested": 18887,
+    "n_deg_up_fc1_fdr05": 238,
+    "n_deg_down_fc1_fdr05": 115,
+    "n_deg_fdr05_any_fc": 13862,
+    "chit1_voom_log2fc": 3.5231,
+    "chit1_voom_fold_change": 11.5,
+    "chit1_raw_normcount_log2fc": 3.9781,
+    "chit1_raw_normcount_fold_change": 15.76,
+    "chit1_pval": 7.274968941354205e-19,
+    "chit1_fdr": 9.321732591272515e-18,
+    "chit1_mannwhitney_p": 4.250626407719373e-31,
+    "subregions": {
+      "Spinal Cord Cervical": {
+        "n_als": 155,
+        "n_ctrl": 41,
+        "chit1_log2fc": 3.9778,
+        "chit1_fold_change": 15.76,
+        "chit1_pval": 2.1937859864005574e-10,
+        "chit1_fdr": 3.2319840815247526e-09
+      },
+      "Spinal Cord Lumbar": {
+        "n_als": 140,
+        "n_ctrl": 43,
+        "chit1_log2fc": 2.7644,
+        "chit1_fold_change": 6.79,
+        "chit1_pval": 2.612480090991829e-07,
+        "chit1_fdr": 1.2933659627408304e-06
+      },
+      "Spinal Cord Thoracic": {
+        "n_als": 43,
+        "n_ctrl": 10,
+        "chit1_log2fc": 4.3169,
+        "chit1_fold_change": 19.93,
+        "chit1_pval": 0.0012932567630526276,
+        "chit1_fdr": 0.07681050466595904
+      }
+    },
+    "coexpression": {
+      "chit1_direct_pearson_r_als": 0.5682,
+      "chit1_direct_pearson_p_als": 2.6160816553557443e-38,
+      "chit1_direct_spearman_rho_als": 0.5639,
+      "chit1_direct_spearman_p_als": 1.2674394208528891e-37,
+      "module_size_r_ge_05": 430,
+      "module_size_used": 430,
+      "module_eigengene_r_als": 0.5864,
+      "module_eigengene_p_als": 2.9313891303771173e-41,
+      "chit1_kME": 0.771,
+      "chit1_kME_p": 2.795962674083832e-86,
+      "marker_correlations": {
+        "TMEM119": {
+          "pearson_r": 0.3466,
+          "pearson_p": 1.2280593693118046e-13,
+          "spearman_rho": 0.3337,
+          "spearman_p": 1.0722929177705733e-12
+        },
+        "P2RY12": {
+          "pearson_r": 0.2623,
+          "pearson_p": 3.1386742563211065e-08,
+          "spearman_rho": 0.2432,
+          "spearman_p": 3.0860921335582685e-07
+        },
+        "CX3CR1": {
+          "pearson_r": 0.1795,
+          "pearson_p": 0.0001768853016930863,
+          "spearman_rho": 0.1862,
+          "spearman_p": 9.92324224178931e-05
+        },
+        "AIF1": {
+          "pearson_r": 0.4872,
+          "pearson_p": 3.933963893389694e-27,
+          "spearman_rho": 0.5075,
+          "spearman_p": 1.1786388410970913e-29
+        },
+        "CD68": {
+          "pearson_r": 0.7546,
+          "pearson_p": 1.0698307523385529e-80,
+          "spearman_rho": 0.7832,
+          "spearman_p": 8.911577772657147e-91
+        },
+        "TREM2": {
+          "pearson_r": 0.6603,
+          "pearson_p": 1.9809899417858447e-55,
+          "spearman_rho": 0.6775,
+          "spearman_p": 2.5067516922444975e-59
+        },
+        "TYROBP": {
+          "pearson_r": 0.6605,
+          "pearson_p": 1.7988119292334388e-55,
+          "spearman_rho": 0.682,
+          "spearman_p": 2.1497857279283707e-60
+        },
+        "CSF1R": {
+          "pearson_r": 0.376,
+          "pearson_p": 5.956891703330503e-16,
+          "spearman_rho": 0.3773,
+          "spearman_p": 4.640321078203484e-16
+        },
+        "CHI3L1": {
+          "pearson_r": 0.4208,
+          "pearson_p": 5.7013790513447e-20,
+          "spearman_rho": 0.4153,
+          "spearman_p": 1.9373623950201626e-19
+        },
+        "MMP9": {
+          "pearson_r": -0.0392,
+          "pearson_p": 0.41592011162055376,
+          "spearman_rho": -0.0485,
+          "spearman_p": 0.3142027710418449
+        },
+        "LYZ": {
+          "pearson_r": 0.6625,
+          "pearson_p": 6.244462891716659e-56,
+          "spearman_rho": 0.6685,
+          "spearman_p": 2.9766732518737254e-57
+        },
+        "CXCL10": {
+          "pearson_r": 0.1026,
+          "pearson_p": 0.03301270422569646,
+          "spearman_rho": 0.1393,
+          "spearman_p": 0.0037214326062480494
+        },
+        "CCL18": {
+          "pearson_r": 0.7445,
+          "pearson_p": 1.798608231269135e-77,
+          "spearman_rho": 0.7461,
+          "spearman_p": 5.606893481036257e-78
+        },
+        "TLR4": {
+          "pearson_r": 0.3198,
+          "pearson_p": 9.884201680991741e-12,
+          "spearman_rho": 0.3297,
+          "spearman_p": 2.06178466645043e-12
+        },
+        "TLR2": {
+          "pearson_r": 0.3756,
+          "pearson_p": 6.351030490830068e-16,
+          "spearman_rho": 0.3559,
+          "spearman_p": 2.4145095198381566e-14
+        },
+        "NFKB1": {
+          "pearson_r": 0.253,
+          "pearson_p": 9.843437346240766e-08,
+          "spearman_rho": 0.2815,
+          "spearman_p": 2.587248743513493e-09
+        },
+        "RELA": {
+          "pearson_r": 0.069,
+          "pearson_p": 0.15216132107716238,
+          "spearman_rho": 0.0712,
+          "spearman_p": 0.13945670139221586
+        },
+        "TNF": {
+          "pearson_r": 0.1725,
+          "pearson_p": 0.00031526131082342126,
+          "spearman_rho": 0.2154,
+          "spearman_p": 6.2677639158606e-06
+        },
+        "IL1B": {
+          "pearson_r": 0.126,
+          "pearson_p": 0.008725225573565596,
+          "spearman_rho": 0.158,
+          "spearman_p": 0.0009821394052877195
+        },
+        "IL6": {
+          "pearson_r": -0.0913,
+          "pearson_p": 0.05789602576485967,
+          "spearman_rho": -0.076,
+          "spearman_p": 0.11469164896138605
+        },
+        "GFAP": {
+          "pearson_r": 0.3252,
+          "pearson_p": 4.242735141055574e-12,
+          "spearman_rho": 0.3002,
+          "spearman_p": 1.9095532459783294e-10
+        },
+        "S100B": {
+          "pearson_r": 0.1702,
+          "pearson_p": 0.0003812068752533343,
+          "spearman_rho": 0.1592,
+          "spearman_p": 0.0009006223341597542
+        },
+        "C1QA": {
+          "pearson_r": 0.3956,
+          "pearson_p": 1.2229888283204587e-17,
+          "spearman_rho": 0.3798,
+          "spearman_p": 2.8736684381867793e-16
+        },
+        "C1QB": {
+          "pearson_r": 0.491,
+          "pearson_p": 1.3459432585155627e-27,
+          "spearman_rho": 0.4865,
+          "spearman_p": 4.807997021467874e-27
+        },
+        "CHAT": {
+          "pearson_r": -0.0033,
+          "pearson_p": 0.9460184517451643,
+          "spearman_rho": -0.0274,
+          "spearman_p": 0.5706020905374244
+        },
+        "SLC18A3": {
+          "pearson_r": -0.1174,
+          "pearson_p": 0.014630402210999477,
+          "spearman_rho": -0.1451,
+          "spearman_p": 0.0025035917227116153
+        },
+        "NEFH": {
+          "pearson_r": -0.0967,
+          "pearson_p": 0.04462925730948058,
+          "spearman_rho": -0.1041,
+          "spearman_p": 0.03044903590216029
+        },
+        "NEFL": {
+          "pearson_r": -0.093,
+          "pearson_p": 0.053515074162101495,
+          "spearman_rho": -0.0888,
+          "spearman_p": 0.06514474972609904
+        }
+      }
+    }
+  },
+  "GSE124439_BrainCortex": {
+    "n_als": 145,
+    "n_ctrl": 17,
+    "n_total": 162,
+    "n_genes_tested": 17358,
+    "n_deg_up_fc1_fdr05": 0,
+    "n_deg_down_fc1_fdr05": 47,
+    "n_deg_fdr05_any_fc": 2564,
+    "chit1_voom_log2fc": 0.3784,
+    "chit1_voom_fold_change": 1.3,
+    "chit1_raw_normcount_log2fc": 1.6216,
+    "chit1_pval": 0.2863430577435265,
+    "chit1_fdr": 0.4918372737974314,
+    "chit1_mannwhitney_p": 0.3643083269858376,
+    "motor_cortex_only_log2fc": 1.072,
+    "motor_cortex_only_pval": 0.08696207557613755,
+    "motor_cortex_only_fdr": 0.40263742540693404,
+    "coexpression": {
+      "chit1_direct_pearson_r_als": 0.084,
+      "chit1_direct_pearson_p_als": 0.28814196254531665,
+      "chit1_direct_spearman_rho_als": 0.0459,
+      "chit1_direct_spearman_p_als": 0.5621782502911479,
+      "module_size_r_ge_05": 9,
+      "module_size_used": 300,
+      "module_eigengene_r_als": -0.0434,
+      "module_eigengene_p_als": 0.5832011521581779,
+      "chit1_kME": 0.5545,
+      "chit1_kME_p": 1.9366712887614337e-14,
+      "marker_correlations": {
+        "TMEM119": {
+          "pearson_r": 0.3182,
+          "pearson_p": 3.681305418849436e-05,
+          "spearman_rho": 0.1476,
+          "spearman_p": 0.060800643909036195
+        },
+        "P2RY12": {
+          "pearson_r": 0.142,
+          "pearson_p": 0.07144518093319957,
+          "spearman_rho": 0.0845,
+          "spearman_p": 0.2847882139733204
+        },
+        "CX3CR1": {
+          "pearson_r": 0.0198,
+          "pearson_p": 0.8024717541915052,
+          "spearman_rho": -0.0454,
+          "spearman_p": 0.5665503614517272
+        },
+        "AIF1": {
+          "pearson_r": 0.1628,
+          "pearson_p": 0.03849267021916374,
+          "spearman_rho": 0.0595,
+          "spearman_p": 0.4521587017287934
+        },
+        "CD68": {
+          "pearson_r": 0.4123,
+          "pearson_p": 4.9948359320597375e-08,
+          "spearman_rho": 0.1564,
+          "spearman_p": 0.04685298699999972
+        },
+        "TREM2": {
+          "pearson_r": 0.3751,
+          "pearson_p": 8.748262705225918e-07,
+          "spearman_rho": 0.2046,
+          "spearman_p": 0.00901079430730175
+        },
+        "TYROBP": {
+          "pearson_r": 0.3532,
+          "pearson_p": 4.0269504189769094e-06,
+          "spearman_rho": 0.159,
+          "spearman_p": 0.04322957283358563
+        },
+        "CSF1R": {
+          "pearson_r": 0.2384,
+          "pearson_p": 0.002251868357007299,
+          "spearman_rho": 0.1652,
+          "spearman_p": 0.0357029358161592
+        },
+        "CHI3L1": {
+          "pearson_r": 0.1603,
+          "pearson_p": 0.041582161867535765,
+          "spearman_rho": 0.0496,
+          "spearman_p": 0.5307844261132888
+        },
+        "MMP9": {
+          "pearson_r": 0.2313,
+          "pearson_p": 0.003065133607863909,
+          "spearman_rho": 0.1778,
+          "spearman_p": 0.02360428198013165
+        },
+        "LYZ": {
+          "pearson_r": 0.238,
+          "pearson_p": 0.0022904454386173433,
+          "spearman_rho": 0.0858,
+          "spearman_p": 0.2776194364385012
+        },
+        "CXCL10": {
+          "pearson_r": 0.0417,
+          "pearson_p": 0.5986757716804509,
+          "spearman_rho": 0.0439,
+          "spearman_p": 0.5789414098195234
+        },
+        "TLR4": {
+          "pearson_r": 0.34,
+          "pearson_p": 9.577887689746518e-06,
+          "spearman_rho": 0.2438,
+          "spearman_p": 0.0017694685219094431
+        },
+        "TLR2": {
+          "pearson_r": 0.2654,
+          "pearson_p": 0.0006415028317094596,
+          "spearman_rho": 0.1174,
+          "spearman_p": 0.13689868326620583
+        },
+        "NFKB1": {
+          "pearson_r": 0.3268,
+          "pearson_p": 2.1949135219269022e-05,
+          "spearman_rho": 0.0818,
+          "spearman_p": 0.3008655258668227
+        },
+        "RELA": {
+          "pearson_r": 0.2244,
+          "pearson_p": 0.004097430936577924,
+          "spearman_rho": 0.0466,
+          "spearman_p": 0.5558425760946644
+        },
+        "IL1B": {
+          "pearson_r": 0.0012,
+          "pearson_p": 0.9883290126141964,
+          "spearman_rho": -0.057,
+          "spearman_p": 0.47131874458916756
+        },
+        "IL6": {
+          "pearson_r": -0.0202,
+          "pearson_p": 0.7988957200866083,
+          "spearman_rho": -0.0237,
+          "spearman_p": 0.7644750791982283
+        },
+        "GFAP": {
+          "pearson_r": 0.2985,
+          "pearson_p": 0.00011431588417847596,
+          "spearman_rho": 0.0803,
+          "spearman_p": 0.3096701374904896
+        },
+        "S100B": {
+          "pearson_r": 0.2672,
+          "pearson_p": 0.000588680297370619,
+          "spearman_rho": 0.0729,
+          "spearman_p": 0.3563628624149065
+        },
+        "C1QA": {
+          "pearson_r": 0.2224,
+          "pearson_p": 0.0044469948662653564,
+          "spearman_rho": 0.1086,
+          "spearman_p": 0.16892079368664875
+        },
+        "C1QB": {
+          "pearson_r": 0.2571,
+          "pearson_p": 0.0009581649663667157,
+          "spearman_rho": 0.1163,
+          "spearman_p": 0.14056747082682794
+        },
+        "NEFH": {
+          "pearson_r": -0.4122,
+          "pearson_p": 5.046959945022653e-08,
+          "spearman_rho": -0.1501,
+          "spearman_p": 0.056550045539947164
+        },
+        "NEFL": {
+          "pearson_r": -0.5519,
+          "pearson_p": 2.694969842807427e-14,
+          "spearman_rho": -0.1756,
+          "spearman_p": 0.02538398352938976
+        }
+      }
+    }
+  },
+  "GSE112676_WholeBlood": {
+    "n_als": 233,
+    "n_ctrl": 508,
+    "n_total": 741,
+    "n_genes_tested": 16848,
+    "n_deg_up_fc1_fdr05": 0,
+    "n_deg_down_fc1_fdr05": 0,
+    "n_deg_fdr05_any_fc": 7197,
+    "chit1_limma_log2fc": -0.0097,
+    "chit1_limma_fold_change": 0.9933,
+    "chit1_pval": 0.19708730042590797,
+    "chit1_fdr": 0.3133163651232022,
+    "coexpression": {
+      "error": "CHIT1 not found"
+    }
+  },
+  "ML_Verification": {
+    "opt_a_mean_transcriptomic_log2fc": 2.5044,
+    "opt_b_cns_mean_transcriptomic_log2fc": 1.9507,
+    "compounds": [
+      {
+        "Compound": "OATD-01",
+        "Reported_Efficacy_Index": 0.93,
+        "Five_Pillar_Mean": 0.924,
+        "Rank": 1
+      },
+      {
+        "Compound": "Allosamidin",
+        "Reported_Efficacy_Index": 0.87,
+        "Five_Pillar_Mean": 0.792,
+        "Rank": 2
+      },
+      {
+        "Compound": "Curcumin",
+        "Reported_Efficacy_Index": 0.82,
+        "Five_Pillar_Mean": 0.77,
+        "Rank": 3
+      },
+      {
+        "Compound": "Ribose-benzene",
+        "Reported_Efficacy_Index": 0.76,
+        "Five_Pillar_Mean": 0.748,
+        "Rank": 4
+      }
+    ]
+  }
+}

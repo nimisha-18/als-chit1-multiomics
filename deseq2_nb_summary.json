@@ -1,0 +1,54 @@
+{
+  "GSE153960_SpinalCord_DESeq2": {
+    "Gene_Symbol": "CHIT1",
+    "baseMean": 733.42,
+    "Log2FC": 3.9551,
+    "Fold_Change": 15.5097,
+    "lfcSE": 0.2398,
+    "Wald_Z": 16.4933,
+    "P_Value": 4.0993931993825533e-61,
+    "FDR": 2.580841311891276e-57,
+    "Mean_Norm_ALS": 921.39,
+    "Mean_Norm_Ctrl": 57.54,
+    "Significant": true,
+    "Regulation": "Upregulated"
+  },
+  "GSE153960_SpinalCord_DEG_Counts": {
+    "total_genes": 18887,
+    "up_fc1_fdr05": 152,
+    "down_fc1_fdr05": 103,
+    "any_fdr05": 13677
+  },
+  "GSE124439_AllCortex_DESeq2": {
+    "Gene_Symbol": "CHIT1",
+    "baseMean": 32.4,
+    "Log2FC": 1.6857,
+    "Fold_Change": 3.217,
+    "lfcSE": 0.5886,
+    "Wald_Z": 2.864,
+    "P_Value": 0.004182945508512763,
+    "FDR": 0.04002622278763205,
+    "Mean_Norm_ALS": 34.94,
+    "Mean_Norm_Ctrl": 10.68,
+    "Significant": true,
+    "Regulation": "Upregulated"
+  },
+  "GSE124439_MotorCortex_DESeq2": {
+    "Gene_Symbol": "CHIT1",
+    "baseMean": 35.3,
+    "Log2FC": 2.4028,
+    "Fold_Change": 5.2884,
+    "lfcSE": 0.8519,
+    "Wald_Z": 2.8207,
+    "P_Value": 0.004792487070197029,
+    "FDR": 0.16153007876598063,
+    "Significant": false,
+    "Regulation": "Non-significant"
+  },
+  "GSE124439_AllCortex_DEG_Counts": {
+    "total_genes": 17358,
+    "up_fc1_fdr05": 5,
+    "down_fc1_fdr05": 66,
+    "any_fdr05": 2129
+  }
+}
